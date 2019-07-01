@@ -1,4 +1,4 @@
-![](Design of the application.png)Team Member: Te Yi Tsai , Sukhada Sheth
+Team Member: Te Yi Tsai , Sukhada Sheth
 
 **1) What is/are the problem/s you want to solve? Please provide background based on research.**
 
