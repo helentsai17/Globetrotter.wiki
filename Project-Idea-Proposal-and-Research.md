@@ -19,8 +19,11 @@ It’s for everyone who likes to travel, plan, log your memories in easy digital
 Most traveling applications are for either planning trip or maintaining diary or expense tracking, however we want to accompany traveler right from the idea of travel to execution to analyzing the expenses after the travel through this application. Sharing a diary would be optional, people who like to keep their diaries personal can do so or if someone wants to make their diary public, they can use the diary sharing feature.
 
 https://www.traveldiariesapp.com
+
 https://journey.cloud/travel-journal
+
 https://use.expensify.com/?dd_pm=none&dd_pm_cat=accounting
+
 https://play.google.com/store/apps/details?id=com.tripit&hl=en_U
 
 **5 )What technologies, APIs etc will you be using to develop this solution? Provide links and explanations.**
@@ -28,3 +31,4 @@ https://play.google.com/store/apps/details?id=com.tripit&hl=en_U
 We will use android studio to develop the app.
 The min SDK19 and target SDK 28.
 Firebase
+![](https://github.com/shethsukhada/Globetrotter/blob/master/Design%20of%20the%20application.png)
