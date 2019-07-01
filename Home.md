@@ -1,6 +1,6 @@
 Team Member: Te Yi Tsai , Sukhada Sheth
 
-**## 1) What is/are the problem/s you want to solve? Please provide background based on research.**
+** 1) What is/are the problem/s you want to solve? Please provide background based on research.**
 
 Everyone loves to travel, but it’s not only about visiting places. Underneath it is so much more, opening our horizons to experience completely different cultures, cuisines and landscapes. And during these experiences we learn a lot of things, we introspect and get moved by the special moments on the way. Travelling is a long process, we research about the destinations, make detailed itinerary, we set up our budget, we click pictures to share on Social Media, maintain a physical diary, keep a track of the expenses. Sometimes we like to share the knowledge of travel to other as much as we can, or sometimes we like to keep it private.
 
